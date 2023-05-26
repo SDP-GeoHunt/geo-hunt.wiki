@@ -13,3 +13,5 @@ Polished the tutorial screen, made a lot of code reviews and various UI fixes !
 #Nicolas
 This sprint I have worked on a lot of fixes regarding the Google Maps and the UI related to them.
 
+# Guillaume
+This sprint I polished multiple UI component as well as fixing bugs including to adding a pipeline to take a photo and retrieve the location, adding a new animation when loading, fixing button that changes size when pressed and improving the coverage
